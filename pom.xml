@@ -43,7 +43,9 @@
                         <configuration>
                             <mainClass>gameoflife.Main</mainClass>
                             <buildArgs>
-                                <arg>--install-exit-handlers</arg>
+                              <arg>--install-exit-handlers</arg>
+                              <arg>--gc=shenandoah</arg>
+                                <arg>-O4</arg>
                             </buildArgs>
                         </configuration>
                     </plugin>
